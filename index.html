@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Data Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .container { display: flex; }
+    .sidebar { width: 200px; padding: 10px; }
+    .main { flex: 1; padding: 10px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h2>Student/Employee Records</h2>
+  
+  <!-- Sorting -->
+  <label for="sort">Sort by:</label>
+  <select id="sort">
+    <option value="name">Name</option>
+    <option value="date">Date</option>
+  </select>
+
+  <div class="container">
+    <!-- Filtering Sidebar -->
+    <div class="sidebar">
+      <h3>Filter by Department</h3>
+      <input type="checkbox" value="HR"> HR<br>
+      <input type="checkbox" value="IT"> IT<br>
+      <input type="checkbox" value="Finance"> Finance<br>
+    </div>
+
+    <!-- Main Table -->
+    <div class="main">
+      <table id="records">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Records will be dynamically inserted here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Department Counts -->
+  <div id="counts">
+    <h3>Department Counts</h3>
+    <!-- Counts will be displayed here -->
+  </div>
+
+  <script>
+    // Example dataset
+    const data = [
+      { name: "Alice", department: "HR", date: "2026-03-01" },
+      { name: "Bob", department: "IT", date: "2026-02-15" },
+      { name: "Charlie", department: "Finance", date: "2026-01-20" },
+      { name: "David", department: "IT", date: "2026-03-05" }
+    ];
+
+    // Functions for sorting, filtering, and counting would go here
+  </script>
+</body>
+</html>

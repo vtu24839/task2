@@ -1,0 +1,80 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+h2 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Container layout */
+.container {
+  display: flex;
+  margin-top: 15px;
+}
+
+/* Sidebar for filters */
+.sidebar {
+  width: 200px;
+  padding: 10px;
+  border-right: 1px solid #ccc;
+  background-color: #fff;
+}
+
+.sidebar h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+/* Main content area */
+.main {
+  flex: 1;
+  padding: 10px;
+  background-color: #fff;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+  cursor: pointer;
+}
+
+/* Department counts section */
+#counts {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+}
+
+#counts h3 {
+  margin-bottom: 10px;
+}
+
+.count-item {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* Dropdown styling */
+#sort {
+  margin-left: 10px;
+  padding: 5px;
+}
